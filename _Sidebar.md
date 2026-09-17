@@ -6,7 +6,7 @@
 
 ### Занятия
 
-- [[Lesson-02]]
+- [[Lesson-03]]
 - [[Week-03]]
 - [[Homework-01]]
 - [[Homework-02]]
