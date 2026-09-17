@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Roadmap]]
+- [[Team-Skills]]
 
 ### Занятия
 

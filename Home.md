@@ -23,6 +23,7 @@
 | [docs/HOMEWORK-01.md](Homework-01) | ДЗ №1 — «Найди боль» |
 | [docs/LESSON-02.md](Lesson-02) | План занятия 2: брейншторм, выбор проектов, поиск заказчиков |
 | [docs/HOMEWORK-02.md](Homework-02) | ДЗ №2 — «Найди заказчика» |
+| [docs/TEAM-SKILLS.md](Team-Skills) | Стек студентов и что из него следует для команд и выбора проектов |
 | [docs/IDEA-PIPELINE.md](Idea-Pipeline) | Устройство инбокса идей и организации на GitHub |
 | [templates/idea-card.md](Idea-Card) | Шаблон карточки идеи — [RU](Idea-Card) · [HY](Idea-Card-HY) · [EN](Idea-Card-EN) |
 | [docs/telegram-messages.md](Telegram-Messages) | Готовые сообщения для чата (RU / HY / EN) |
