@@ -28,6 +28,7 @@
 | [docs/ARCHITECTURE.md](Architecture) | Архитектура трёх проектов: одна форма, правило core/cli, чего не делаем |
 | [docs/CLUSTER.md](Cluster) | Серверный кластер: изоляция, доступы, деплой, фоллбэки |
 | [lessons/README.md](Lessons) | Задания и `check.py` — проверка, линтер, подсказки |
+| [lessons/HOWTO.md](Howto) | Как писать программы по шагам — разбор заданий, чтение ошибок |
 | [docs/TEAM-SKILLS.md](Team-Skills) | Стек студентов и что из него следует для команд и выбора проектов |
 | [docs/IDEA-PIPELINE.md](Idea-Pipeline) | Устройство инбокса идей и организации на GitHub |
 | [templates/idea-card.md](Idea-Card) | Шаблон карточки идеи — [RU](Idea-Card) · [HY](Idea-Card-HY) · [EN](Idea-Card-EN) |

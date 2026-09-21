@@ -12,6 +12,7 @@
 - [[Lesson-04]]
 - [[Week-03]]
 - [[Lessons]]
+- [[Howto]]
 - [[Homework-01]]
 - [[Homework-02]]
 
