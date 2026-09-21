@@ -25,6 +25,9 @@
 | [docs/LESSON-04.md](Lesson-04) | Занятие 4 (22.09): команды и первая программа |
 | [docs/WEEK-03.md](Week-03) | Неделя 3 по дням: Python, git, первая программа на сервере |
 | [docs/HOMEWORK-02.md](Homework-02) | ДЗ №2 — «Найди заказчика» |
+| [docs/ARCHITECTURE.md](Architecture) | Архитектура трёх проектов: одна форма, правило core/cli, чего не делаем |
+| [docs/CLUSTER.md](Cluster) | Серверный кластер: изоляция, доступы, деплой, фоллбэки |
+| [lessons/README.md](Lessons) | Задания и `check.py` — проверка, линтер, подсказки |
 | [docs/TEAM-SKILLS.md](Team-Skills) | Стек студентов и что из него следует для команд и выбора проектов |
 | [docs/IDEA-PIPELINE.md](Idea-Pipeline) | Устройство инбокса идей и организации на GitHub |
 | [templates/idea-card.md](Idea-Card) | Шаблон карточки идеи — [RU](Idea-Card) · [HY](Idea-Card-HY) · [EN](Idea-Card-EN) |

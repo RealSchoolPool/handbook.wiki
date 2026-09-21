@@ -3,12 +3,15 @@
 - [[Home]]
 - [[Roadmap]]
 - [[Team-Skills]]
+- [[Architecture]]
+- [[Cluster]]
 
 ### Занятия
 
 - [[Lesson-03]]
 - [[Lesson-04]]
 - [[Week-03]]
+- [[Lessons]]
 - [[Homework-01]]
 - [[Homework-02]]
 
