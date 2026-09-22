@@ -10,6 +10,7 @@
 
 - [[Lesson-03]]
 - [[Lesson-04]]
+- [[Lesson-06]]
 - [[Week-03]]
 - [[Lessons]]
 - [[Howto]]
