@@ -27,6 +27,7 @@
 | [docs/WEEK-03.md](Week-03) | Неделя 3 по дням: Python, git, первая программа на сервере |
 | [docs/HOMEWORK-02.md](Homework-02) | ДЗ №2 — «Найди заказчика» |
 | [docs/HOMEWORK-03.md](Homework-03) | ДЗ №3 — «Принеси настоящие данные» |
+| [docs/HOMEWORK-04.md](Homework-04) | ДЗ №4 — «Список, фильтр, печать»: task03, task04 и фильтр на данных проекта |
 | [docs/ARCHITECTURE.md](Architecture) | Архитектура трёх проектов: одна форма, правило core/cli, чего не делаем |
 | [docs/CLUSTER.md](Cluster) | Серверный кластер: изоляция, доступы, деплой, фоллбэки |
 | [lessons/README.md](Lessons) | Задания и `check.py` — проверка, линтер, подсказки |
