@@ -18,6 +18,7 @@
 - [[Homework-02]]
 - [[Homework-03]]
 - [[Homework-04]]
+- [[Homework-05]]
 
 ### Шаблоны
 

@@ -28,6 +28,7 @@
 | [docs/HOMEWORK-02.md](Homework-02) | ДЗ №2 — «Найди заказчика» |
 | [docs/HOMEWORK-03.md](Homework-03) | ДЗ №3 — «Принеси настоящие данные» |
 | [docs/HOMEWORK-04.md](Homework-04) | ДЗ №4 — «Список, фильтр, печать»: task03, task04 и фильтр на данных проекта |
+| [docs/HOMEWORK-05.md](Homework-05) | ДЗ №5 — «Решает, но не печатает»: core/cli и первая своя проверка |
 | [docs/ARCHITECTURE.md](Architecture) | Архитектура трёх проектов: одна форма, правило core/cli, чего не делаем |
 | [docs/CLUSTER.md](Cluster) | Серверный кластер: изоляция, доступы, деплой, фоллбэки |
 | [lessons/README.md](Lessons) | Задания и `check.py` — проверка, линтер, подсказки |
